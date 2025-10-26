@@ -8,7 +8,9 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon server.js"
+    "start": "nodemon server.js",
+    "ddeploy": "vercel --regions bom1",
+    "pdeploy": "vercel --prod --regions bom1"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
